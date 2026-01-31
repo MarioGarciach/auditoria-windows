@@ -120,5 +120,6 @@ Este proyecto está bajo la licencia MIT. Ver [LICENSE](LICENSE) para más detal
 
 ## 🤝 Contacto
 
-Mario - [@tuusuario](https://github.com/MarioGarciach)  
+Mario - [@MarioGarciach](https://github.com/MarioGarciach)  
 Enlace del proyecto: [auditoria-windows](https://github.com/tuusuario/auditoria-windows)
+
