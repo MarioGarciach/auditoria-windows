@@ -20,12 +20,13 @@ Script PowerShell para auditoría completa de sistemas Windows. Recopila informa
 ### Método 1: Descarga directa
 ```powershell
 # Descargar script
-Invoke-WebRequest -Uri "https://raw.githubusercontent.com/tuusuario/auditoria-windows/main/src/auditoria-rendimiento.ps1" -OutFile "auditoria.ps1"
+Invoke-WebRequest -Uri "https://github.com/MarioGarciach/auditoria-windows/blob/2072e6054878a28a8a82f8cd138e0c2e1e148df3/src/auditoria-rendimiento.ps1" -OutFile "auditoria.ps1"
 ```
 
 ### Método 2: Clonar repositorio
 ```powershell
-git clone https://github.com/tuusuario/auditoria-windows.git
+git clone
+https://github.com/MarioGarciach/auditoria-windows/blob/2072e6054878a28a8a82f8cd138e0c2e1e148df3/src/auditoria-rendimiento.ps1.git
 cd auditoria-windows
 ```
 
@@ -122,4 +123,5 @@ Este proyecto está bajo la licencia MIT. Ver [LICENSE](LICENSE) para más detal
 
 Mario - [@MarioGarciach](https://github.com/MarioGarciach)  
 Enlace del proyecto: [auditoria-windows](https://github.com/tuusuario/auditoria-windows)
+
 
